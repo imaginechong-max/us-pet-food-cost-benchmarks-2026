@@ -1,0 +1,408 @@
+{
+  "version": "2026.1",
+  "updated": "2026-12",
+  "currency": "USD",
+  "energyEquations": {
+    "rerFormula": "RER = 70 * (weight_kg ^ 0.75)",
+    "lbToKg": 0.45359237,
+    "dogLifeStageMultipliers": [
+      {
+        "id": "puppy_0_4m",
+        "label": "Puppy 0–4m",
+        "k": 3,
+        "useIdealWeight": false
+      },
+      {
+        "id": "puppy_4_12m",
+        "label": "Puppy 4–12m",
+        "k": 2,
+        "useIdealWeight": false
+      },
+      {
+        "id": "neutered_adult",
+        "label": "Neutered Adult",
+        "k": 1.6,
+        "useIdealWeight": false
+      },
+      {
+        "id": "intact_adult",
+        "label": "Intact Adult",
+        "k": 1.8,
+        "useIdealWeight": false
+      },
+      {
+        "id": "inactive_prone",
+        "label": "Inactive / Prone",
+        "k": 1.3,
+        "useIdealWeight": true
+      },
+      {
+        "id": "weight_loss",
+        "label": "Weight Loss",
+        "k": 1,
+        "useIdealWeight": true
+      },
+      {
+        "id": "active_working",
+        "label": "Active / Working",
+        "k": 2.2,
+        "useIdealWeight": false
+      }
+    ],
+    "catLifeStageMultipliers": [
+      {
+        "id": "kitten",
+        "label": "Kitten",
+        "k": 2.5,
+        "useIdealWeight": false
+      },
+      {
+        "id": "neutered_indoor",
+        "label": "Indoor Neutered",
+        "k": 1.2,
+        "useIdealWeight": false
+      },
+      {
+        "id": "intact_adult",
+        "label": "Intact Adult",
+        "k": 1.4,
+        "useIdealWeight": false
+      },
+      {
+        "id": "inactive_prone",
+        "label": "Inactive / Prone",
+        "k": 1,
+        "useIdealWeight": true
+      },
+      {
+        "id": "weight_loss",
+        "label": "Weight Loss",
+        "k": 0.85,
+        "useIdealWeight": true
+      },
+      {
+        "id": "active_outdoor",
+        "label": "Active / Outdoor",
+        "k": 1.6,
+        "useIdealWeight": false
+      }
+    ],
+    "mixedFeedingPresets": [
+      {
+        "id": "full_fresh",
+        "label": "100% Full Fresh",
+        "freshShare": 1,
+        "baseShare": 0
+      },
+      {
+        "id": "half_fresh",
+        "label": "50% Half-Fresh + 50% Kibble",
+        "freshShare": 0.5,
+        "baseShare": 0.5
+      },
+      {
+        "id": "topper_25",
+        "label": "25% Fresh Topper + 75% Kibble",
+        "freshShare": 0.25,
+        "baseShare": 0.75
+      },
+      {
+        "id": "wet_dry_50_50",
+        "label": "Cat 50% Wet + 50% Dry",
+        "freshShare": 0.5,
+        "baseShare": 0.5
+      },
+      {
+        "id": "wet_1_can_plus_dry",
+        "label": "Cat 1 Can/Day + Dry Balance",
+        "freshShare": null,
+        "baseShare": null
+      }
+    ]
+  },
+  "canineBenchmarks": [
+    {
+      "brand": "The Farmer's Dog",
+      "dietFormat": "fresh-cooked",
+      "category": "Fresh-Cooked Delivery",
+      "kcalPerLb": 640,
+      "usdPer1000Kcal": 9.85,
+      "sample40lbRegularMonthlyUsd": 268,
+      "sample40lbHalfFreshMonthlyUsd": 134,
+      "sample40lbTopperMonthlyUsd": 67,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Ollie (Fresh)",
+      "dietFormat": "fresh-cooked",
+      "category": "Fresh-Cooked Delivery",
+      "kcalPerLb": 698,
+      "usdPer1000Kcal": 7.01,
+      "sample40lbRegularMonthlyUsd": 207,
+      "sample40lbHalfFreshMonthlyUsd": 114,
+      "sample40lbTopperMonthlyUsd": 57,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Spot & Tango (Fresh)",
+      "dietFormat": "fresh-cooked",
+      "category": "Fresh-Cooked Delivery",
+      "kcalPerLb": 760,
+      "usdPer1000Kcal": 7.6,
+      "sample40lbRegularMonthlyUsd": 215,
+      "sample40lbHalfFreshMonthlyUsd": 112,
+      "sample40lbTopperMonthlyUsd": 58,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Spot & Tango (UnKibble)",
+      "dietFormat": "air-dried",
+      "category": "Gently Dried (FreshDry)",
+      "kcalPerLb": 1981,
+      "usdPer1000Kcal": 4.5,
+      "sample40lbRegularMonthlyUsd": 135,
+      "sample40lbHalfFreshMonthlyUsd": 70,
+      "sample40lbTopperMonthlyUsd": 36,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Nom Nom",
+      "dietFormat": "fresh-cooked",
+      "category": "Fresh-Cooked Delivery",
+      "kcalPerLb": 650,
+      "usdPer1000Kcal": 8.15,
+      "sample40lbRegularMonthlyUsd": 236,
+      "sample40lbHalfFreshMonthlyUsd": 122,
+      "sample40lbTopperMonthlyUsd": 62,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Sundays for Dogs",
+      "dietFormat": "air-dried",
+      "category": "Air-Dried Delivery",
+      "kcalPerLb": 1650,
+      "usdPer1000Kcal": 7.25,
+      "sample40lbRegularMonthlyUsd": 216,
+      "sample40lbHalfFreshMonthlyUsd": 112,
+      "sample40lbTopperMonthlyUsd": 57,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "We Feed Raw",
+      "dietFormat": "raw",
+      "category": "Frozen Raw Patties",
+      "kcalPerLb": 580,
+      "usdPer1000Kcal": 5.45,
+      "sample40lbRegularMonthlyUsd": 162,
+      "sample40lbHalfFreshMonthlyUsd": 85,
+      "sample40lbTopperMonthlyUsd": 43,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Freshpet (Retail Rolls)",
+      "dietFormat": "fresh-cooked",
+      "category": "Retail Refrigerated Fresh",
+      "kcalPerLb": 620,
+      "usdPer1000Kcal": 5.25,
+      "sample40lbRegularMonthlyUsd": 162,
+      "sample40lbHalfFreshMonthlyUsd": 82,
+      "sample40lbTopperMonthlyUsd": 42,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Maev",
+      "dietFormat": "raw",
+      "category": "Frozen Raw Cubes",
+      "kcalPerLb": 500,
+      "usdPer1000Kcal": 9.4,
+      "sample40lbRegularMonthlyUsd": 278,
+      "sample40lbHalfFreshMonthlyUsd": 141,
+      "sample40lbTopperMonthlyUsd": 72,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Purina Pro Plan (Adult Dry)",
+      "dietFormat": "kibble",
+      "category": "Dry Kibble Benchmark",
+      "kcalPerLb": 1720,
+      "usdPer1000Kcal": 1.44,
+      "sample40lbRegularMonthlyUsd": 43,
+      "sample40lbHalfFreshMonthlyUsd": null,
+      "sample40lbTopperMonthlyUsd": null,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Hill's Science Diet (Adult Dry)",
+      "dietFormat": "kibble",
+      "category": "Dry Kibble Benchmark",
+      "kcalPerLb": 1650,
+      "usdPer1000Kcal": 1.85,
+      "sample40lbRegularMonthlyUsd": 55,
+      "sample40lbHalfFreshMonthlyUsd": null,
+      "sample40lbTopperMonthlyUsd": null,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Blue Buffalo (Life Protection)",
+      "dietFormat": "kibble",
+      "category": "Dry Kibble Benchmark",
+      "kcalPerLb": 1650,
+      "usdPer1000Kcal": 1.65,
+      "sample40lbRegularMonthlyUsd": 49,
+      "sample40lbHalfFreshMonthlyUsd": null,
+      "sample40lbTopperMonthlyUsd": null,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Kirkland Signature (Costco Dry)",
+      "dietFormat": "kibble",
+      "category": "Warehouse Bulk Kibble",
+      "kcalPerLb": 1650,
+      "usdPer1000Kcal": 0.58,
+      "sample40lbRegularMonthlyUsd": 17,
+      "sample40lbHalfFreshMonthlyUsd": null,
+      "sample40lbTopperMonthlyUsd": null,
+      "verifiedAt": "2026-12-02"
+    }
+  ],
+  "felineBenchmarks": [
+    {
+      "brand": "Smalls",
+      "dietFormat": "fresh-cooked",
+      "category": "Fresh-Cooked Cat Delivery",
+      "kcalPerLb": 640,
+      "usdPer1000Kcal": 17.5,
+      "sample10lbRegularMonthlyUsd": 115,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Raised Right Cat",
+      "dietFormat": "fresh-cooked",
+      "category": "Fresh-Cooked Cat Delivery",
+      "kcalPerLb": 528,
+      "usdPer1000Kcal": 19.3,
+      "sample10lbRegularMonthlyUsd": 129,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Viva Raw Cat",
+      "dietFormat": "raw",
+      "category": "Frozen Raw Cat Delivery",
+      "kcalPerLb": 720,
+      "usdPer1000Kcal": 11.4,
+      "sample10lbRegularMonthlyUsd": 76,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Freshpet Vital Cat",
+      "dietFormat": "fresh-cooked",
+      "category": "Retail Refrigerated Cat",
+      "kcalPerLb": 594,
+      "usdPer1000Kcal": 10.1,
+      "sample10lbRegularMonthlyUsd": 68,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Nom Nom (Cat)",
+      "dietFormat": "fresh-cooked",
+      "category": "Discontinued Cat Line",
+      "kcalPerLb": null,
+      "usdPer1000Kcal": 0,
+      "sample10lbRegularMonthlyUsd": 0,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "KatKin",
+      "dietFormat": "fresh-cooked",
+      "category": "UK-Only Fresh Cat",
+      "kcalPerLb": 603,
+      "usdPer1000Kcal": 12.2,
+      "sample10lbRegularMonthlyUsd": 82,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Untamed",
+      "dietFormat": "wet",
+      "category": "UK-Only Cat Tins",
+      "kcalPerLb": 480,
+      "usdPer1000Kcal": 12.8,
+      "sample10lbRegularMonthlyUsd": 85,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Friskies Paté (5.5 oz Can)",
+      "dietFormat": "wet",
+      "category": "Budget Wet Canned",
+      "kcalPerLb": 495,
+      "usdPer1000Kcal": 5.59,
+      "sample10lbRegularMonthlyUsd": 37,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Fancy Feast Classic Paté (3 oz)",
+      "dietFormat": "wet",
+      "category": "Value Wet Canned",
+      "kcalPerLb": 480,
+      "usdPer1000Kcal": 9.11,
+      "sample10lbRegularMonthlyUsd": 61,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Tiki Cat (2.8 oz Can)",
+      "dietFormat": "wet",
+      "category": "Premium Wet Canned",
+      "kcalPerLb": 543,
+      "usdPer1000Kcal": 20.53,
+      "sample10lbRegularMonthlyUsd": 137,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Weruva Classic (3 oz Can)",
+      "dietFormat": "wet",
+      "category": "High-Moisture Wet Canned",
+      "kcalPerLb": 347,
+      "usdPer1000Kcal": 28.46,
+      "sample10lbRegularMonthlyUsd": 190,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Purina Pro Plan Wet (3 oz Can)",
+      "dietFormat": "wet",
+      "category": "Specialty Wet Canned",
+      "kcalPerLb": 453,
+      "usdPer1000Kcal": 19.41,
+      "sample10lbRegularMonthlyUsd": 130,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Purina ONE (Cat Dry)",
+      "dietFormat": "kibble",
+      "category": "Value Cat Dry Kibble",
+      "kcalPerLb": 1769,
+      "usdPer1000Kcal": 1.5,
+      "sample10lbRegularMonthlyUsd": 10,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Purina Pro Plan (Cat Dry)",
+      "dietFormat": "kibble",
+      "category": "Premium Cat Dry Kibble",
+      "kcalPerLb": 1916,
+      "usdPer1000Kcal": 2.35,
+      "sample10lbRegularMonthlyUsd": 16,
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "brand": "Hill's Science Diet (Cat Dry)",
+      "dietFormat": "kibble",
+      "category": "Vet-Channel Cat Dry Kibble",
+      "kcalPerLb": 1680,
+      "usdPer1000Kcal": 2.8,
+      "sample10lbRegularMonthlyUsd": 19,
+      "verifiedAt": "2026-12-02"
+    }
+  ],
+  "disclaimer": "Mathematical feeding and budget estimation only — not veterinary medical advice, therapeutic diet prescriptions, or diagnosis. Individual pet metabolism can vary by ±50%.",
+  "source": "https://petfoodledger.com",
+  "contact": "contact@petfoodledger.com"
+}
